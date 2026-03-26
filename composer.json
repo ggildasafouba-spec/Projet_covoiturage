@@ -1,0 +1,14 @@
+{
+  "name": "gildas/projet-covoiturage",
+  "description": "Application MVC PHP de covoiturage interne",
+  "require-dev": {
+    "phpunit/phpunit": "^10.5",
+    "phpstan/phpstan": "^1.11"
+  },
+  "autoload": {
+    "classmap": [
+      "app/",
+      "config/"
+    ]
+  }
+}
