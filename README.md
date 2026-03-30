@@ -1,6 +1,8 @@
 # Touché pas au klaxon
 
-Application web MVC en PHP pour la diffusion de trajets internes et le covoiturage en entreprise.
+# 🚗 Projet Covoiturage
+
+Application web de covoiturage permettant aux utilisateurs de proposer et réserver des trajets en ligne.
 
 ## Fonctionnalités
 - Page d'accueil publique avec trajets futurs et places disponibles
