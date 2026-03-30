@@ -38,5 +38,7 @@ Application web de covoiturage permettant aux utilisateurs de proposer et réser
 - Validation métier côté serveur
 - Base PHPUnit et PHPStan
 
-## Auteur
-AFOUBA Germain Gildas
+## 👨‍💼 Auteur
+- Germain Gildas AFOUBA
+- Développeur Full Stack
+- GitHub : https://github.com/ggildasafouba-spec
